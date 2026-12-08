@@ -47,11 +47,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [1221-split-a-string-in-balanced-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1512-number-of-good-pairs](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1512-number-of-good-pairs) |
 ## String
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0389-find-the-difference) |
+| [1221-split-a-string-in-balanced-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1678-goal-parser-interpretation](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1678-goal-parser-interpretation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2942-find-words-containing-character](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2942-find-words-containing-character) |
@@ -100,4 +102,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2236-root-equals-sum-of-children](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2236-root-equals-sum-of-children) |
+## Greedy
+|  |
+| ------- |
+| [1221-split-a-string-in-balanced-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1221-split-a-string-in-balanced-strings) |
 <!---LeetCode Topics End-->
