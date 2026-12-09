@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1512-number-of-good-pairs) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1822-sign-of-the-product-of-an-array) |
+| [2427-number-of-common-factors](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2427-number-of-common-factors) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2652-sum-multiples) |
 ## Counting
@@ -106,4 +107,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1221-split-a-string-in-balanced-strings) |
+## Enumeration
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2427-number-of-common-factors) |
+## Number Theory
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2427-number-of-common-factors) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2427-number-of-common-factors) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
