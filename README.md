@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [1512-number-of-good-pairs](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1512-number-of-good-pairs) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0036-valid-sudoku) |
 | [0389-find-the-difference](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0389-find-the-difference) |
 | [1512-number-of-good-pairs](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1512-number-of-good-pairs) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Math
 |  |
 | ------- |
@@ -51,12 +53,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1512-number-of-good-pairs](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1512-number-of-good-pairs) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1684-count-the-number-of-consistent-strings) |
 ## String
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0389-find-the-difference) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1678-goal-parser-interpretation](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1678-goal-parser-interpretation) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2942-find-words-containing-character](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2942-find-words-containing-character) |
 ## Simulation
@@ -97,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0389-find-the-difference) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Tree
 |  |
 | ------- |
