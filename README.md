@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0036-valid-sudoku](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0036-valid-sudoku) |
 | [0389-find-the-difference](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0389-find-the-difference) |
+| [0567-permutation-in-string](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0567-permutation-in-string) |
 | [1512-number-of-good-pairs](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1512-number-of-good-pairs) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1684-count-the-number-of-consistent-strings) |
 ## Math
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0389-find-the-difference](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0389-find-the-difference) |
+| [0567-permutation-in-string](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0567-permutation-in-string) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1678-goal-parser-interpretation](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1678-goal-parser-interpretation) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0567-permutation-in-string](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0567-permutation-in-string) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Binary Search
 |  |
@@ -136,4 +139,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0567-permutation-in-string](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
