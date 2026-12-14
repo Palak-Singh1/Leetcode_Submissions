@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0012-integer-to-roman) |
 | [0036-valid-sudoku](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0036-valid-sudoku) |
 | [0389-find-the-difference](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0389-find-the-difference) |
 | [0567-permutation-in-string](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0567-permutation-in-string) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0012-integer-to-roman) |
 | [1512-number-of-good-pairs](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1512-number-of-good-pairs) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2427-number-of-common-factors](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2427-number-of-common-factors) |
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0012-integer-to-roman) |
 | [0389-find-the-difference](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0389-find-the-difference) |
 | [0567-permutation-in-string](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0567-permutation-in-string) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1221-split-a-string-in-balanced-strings) |
