@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0012-integer-to-roman) |
+| [0069-sqrtx](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0069-sqrtx) |
 | [1512-number-of-good-pairs](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1512-number-of-good-pairs) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2427-number-of-common-factors](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2427-number-of-common-factors) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0162-find-peak-element) |
@@ -145,4 +147,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0567-permutation-in-string](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0567-permutation-in-string) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
