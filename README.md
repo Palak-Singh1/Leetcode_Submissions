@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0610-triangle-judgement](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0610-triangle-judgement) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1148-article-views-i](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1148-article-views-i) |
+| [1484-group-sold-products-by-the-date](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1484-group-sold-products-by-the-date) |
 | [1661-average-time-of-process-per-machine](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1661-average-time-of-process-per-machine) |
 | [1667-fix-names-in-a-table](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1667-fix-names-in-a-table) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1741-find-total-time-spent-by-each-employee) |
