@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1684-count-the-number-of-consistent-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2574-left-and-right-sum-differences) |
 | [2733-neither-minimum-nor-maximum](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2733-neither-minimum-nor-maximum) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1394-find-lucky-integer-in-an-array](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1512-number-of-good-pairs) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1684-count-the-number-of-consistent-strings) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2085-count-common-words-with-one-occurrence) |
 ## Math
 |  |
 | ------- |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1394-find-lucky-integer-in-an-array](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1512-number-of-good-pairs) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1684-count-the-number-of-consistent-strings) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2085-count-common-words-with-one-occurrence) |
 ## String
 |  |
 | ------- |
@@ -88,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1678-goal-parser-interpretation](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1678-goal-parser-interpretation) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2085-count-common-words-with-one-occurrence](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2942-find-words-containing-character](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2942-find-words-containing-character) |
 ## Simulation
 |  |
