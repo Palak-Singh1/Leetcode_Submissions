@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2351-first-letter-to-appear-twice](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2351-first-letter-to-appear-twice) |
 ## Math
 |  |
 | ------- |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1684-count-the-number-of-consistent-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2351-first-letter-to-appear-twice](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2351-first-letter-to-appear-twice) |
 ## String
 |  |
 | ------- |
@@ -99,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2085-count-common-words-with-one-occurrence) |
+| [2351-first-letter-to-appear-twice](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2351-first-letter-to-appear-twice) |
 | [2942-find-words-containing-character](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2942-find-words-containing-character) |
 ## Simulation
 |  |
@@ -147,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0389-find-the-difference](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/0389-find-the-difference) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/1684-count-the-number-of-consistent-strings) |
+| [2351-first-letter-to-appear-twice](https://github.com/Palak-Singh1/Leetcode_Submissions/tree/master/2351-first-letter-to-appear-twice) |
 ## Tree
 |  |
 | ------- |
